@@ -1,5 +1,6 @@
 .env
 node_modules/
+dest/
 var/
 .yalc/
 yalc.lock
