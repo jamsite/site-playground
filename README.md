@@ -4,7 +4,7 @@ Jamsite playground site for trying out features.
 
 ## Install
 
-Install npm depencencies:
+Install npm dependencies:
 
 `npm i`
 
